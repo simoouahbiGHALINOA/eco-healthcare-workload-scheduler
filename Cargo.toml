@@ -1,0 +1,12 @@
+[package]
+name = "eco-healthcare-workload-scheduler"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+name = "eco_healthcare_workload_scheduler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-healthcare-workload-scheduler"
+path = "src/main.rs"
