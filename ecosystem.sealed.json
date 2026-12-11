@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-workload-scheduler",
+  "iv": "3C5l83593g-FhJ7i",
+  "authTag": "2nZSpkDaK9PZBF7X-pxmCA",
+  "ciphertext": "Y9LdelgBs3kZsxNklPOmfgEGPQAFQ6BskIYwD2P258QYYS3aqLZ0IHgDvfbFdBfebas30RGurFBvTr3mKLH3lAdoT11eT-3EpIQw_nbjMyE0Vjp4uR5XKFesWF6P2sCCwo9T74x94OFs_K3xgONzCnmxpZBlJpkvX2EQ7hpqTQz5UyycdNFCc8Cc8VFV1to57svC25oqbgSNlvusEVbTPtQY5Cr3rp_H-FFOEHbFwDyfaKAy9XAkyuQv-rjild5sOSZ6gIK4xAj_czjAN_5-HD522xXcuvihKiwTX-Kixzy7sDIM9nnW9J6K-HkIH1LpsT-8eiP8TVx8XC2Wb9cQKx5gvjKBVhDUY9oA8I6Pk1iB3DKEhtXI7KYudL7B-0frmPISWHe7_ztk9aev7TEAzqqQ-t28EDAtgZj5NiAhE7k68oojDZ45gop-mZ3BbpoUSTAFYyg8yHf30hpQ899bktS85T7g-49H81W94h3lgDU96AHiIe7EoC2GdhS00fEr8ZEu2MThS0W0TUmqxLUpulvnqHnDSrti6QCDoekknujAYXXrsFvd40Q3yWTL5RXnl1ZyH_xZHuaBZlMzePuuRonjuT1kPbRcfWOdG8SmRAhggtYNLIqx6VzJFHopmhADNPPjwm4QaEt1Ubf63FMBlaTGF0YtwAIsJc-NAl_6QsvUtq270IlzzL5E0T9wfd8vX_sGAY5soK81kwwawVPffp0a0fBKwo4trZgNSZ5DNVri5PgAjh934MLFXUUGfYhMP6aCRvw14tHFGNsmWdMFZsQZmpMGcIFAow",
+  "encryptedAt": "2026-12-11T08:12:29.978Z"
+}
